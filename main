@@ -1,0 +1,17 @@
+import streamlit as st
+import streamlit.components.v1 as components
+
+st.set_page_config(page_title="My AI Portfolio", layout="wide")
+
+st.title("My AI Portfolio")
+
+components.html(
+    """
+    <iframe src="https://gamma.app/embed/t87xshooslup7j2" 
+            style="width: 100%; max-width: 100%; height: 600px; border: none;" 
+            allow="fullscreen" 
+            title="Welcome to My AI Portofolio">
+    </iframe>
+    """,
+    height=620,
+)
